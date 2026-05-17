@@ -1,0 +1,60 @@
+.calculator {
+    width: min(500px, 100%);
+}
+
+@media screen and (max-width: 768px) {
+    .calculator {
+        margin: 20px auto;
+    }
+
+    .inner_cal {
+        padding: 16px;
+    }
+
+    .display {
+        min-height: 90px;
+    }
+
+    .current-operand {
+        font-size: 2rem;
+    }
+
+    .key_outer {
+        gap: 6px;
+        padding: 10px;
+    }
+
+    .key {
+        padding: 14px 8px;
+        font-size: 16px;
+    }
+}
+
+@media screen and (max-width: 426px) {
+    .calculator {
+        margin: 12px auto;
+        border-radius: 14px;
+    }
+
+    .inner_cal {
+        padding: 14px;
+    }
+
+    .display {
+        min-height: 75px;
+    }
+
+    .current-operand {
+        font-size: 1.75rem;
+    }
+
+    .key_outer {
+        gap: 6px;
+        padding: 8px;
+    }
+
+    .key {
+        padding: 12px 6px;
+        font-size: 15px;
+    }
+}
